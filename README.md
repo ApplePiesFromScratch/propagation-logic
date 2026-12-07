@@ -25,6 +25,11 @@ $ python library_verify.py
   verdict PASS/STIPULATED   chain 86 sealed, replay=intact   1.3s
 ```
 
+## Lean
+
+`lean/PropagationLogic.lean` is the framework's core operations in Lean 4, in one file, with no axioms: the kernel
+prints "does not depend on any axioms" for every result (`lean lean/PropagationLogic.lean`). See `lean/README.md`.
+
 ## The numbers (measured, not estimated)
 
 | | |
