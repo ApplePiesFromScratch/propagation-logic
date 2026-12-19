@@ -29,7 +29,7 @@ $ python library_verify.py
 
 | | |
 |---|---|
-| Carriers | **85** across 9 sections |
+| Carriers | **89** across 10 sections |
 | Claims in the Forces/Breaks tables | **218** |
 | Decided by executable check | **113 (51.8%)** — 99 FORCED, 7 EMPIRICAL, 7 CONDITIONAL |
 | Honestly inherited | 102 PRESUMED (each with its citation), 2 STIPULATED, 1 OPEN (P vs NP — the only claim allowed that tier) |
@@ -127,7 +127,7 @@ python tools/render_catalog.py         # regenerate CATALOG.md
 
 Printed with every verdict, kept here too: PRESUMED entries are not
 doubted, only unpaid-for locally. The insight prose is commentary — the
-checks decide the tables. And 85 carriers is a library, not the space
+checks decide the tables. And 89 carriers is a library, not the space
 of all formal systems: the mapping guide is the door, and it is open.
 
 MIT license. Trust infrastructure should not be paywalled.

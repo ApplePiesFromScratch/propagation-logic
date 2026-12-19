@@ -2,7 +2,7 @@
 
 *Rendered from `carriers/` by `tools/render_catalog.py`. Every **FORCED/EMPIRICAL/CONDITIONAL** badge below was earned by an executable check at render time; every *PRESUMED/OPEN/STIPULATED* line says so and cites. `P/G→Q` is constant; only V, G, θ vary.*
 
-**85 carriers · 218 claims · 113 machine-decided (51.8% paid fraction)**
+**89 carriers · 231 claims · 126 machine-decided (54.5% paid fraction)**
 
 ## Propositional Logic — 14 carriers
 
@@ -1805,3 +1805,100 @@ Special relativity's move replayed on the quantum state: no observer-independent
 - *PRESUMED* — cross-perspective facts require care; correlations taken as primitive  (Frauchiger-Renner adjacent debates; PRESUMED)
 
 **Useful for:** loop quantum gravity · quantum reference frames · Bell without absolutes
+
+
+## Generated Atlas — 4 carriers
+
+### 86 · Process calc pairs (`PROC_PAIR`)
+*studio process-calc / workbook module 4*
+
+| | |
+|---|---|
+| **V** | Q-pairs (v, r) |
+| **G** | isolate; Leibniz mix; rate = top.r / bottom.r |
+| **θ** | dead isolator r=0 refuses; divisor v=0 refuses |
+
+A rate is a ratio of two channels under one cut. Five + * / on Q send x^2 at 3 to 6. The school path uses five ops and lands on 6+h. Deleting h is not an op on Q.
+
+**Forces**
+- **FORCED** `proc_gauge_six` — rate(x*x,x) at 3 is 6 for seeds 1,2,1/2,10,1/3
+  - *seeds ['1', '2', '1/2', '10', '1/3'] all give 6*
+- **FORCED** `proc_ops_tape` — pair path is 5 arithmetic ops to 6; school path 5 ops to 6+h
+  - *pair ops=5 val=6; school val=13/2*
+
+**Breaks on**
+- **FORCED** `proc_dead_isolator` — rate against r=0 refuses
+  - *r=0 refuses*
+- **FORCED** `proc_collision` — (9,6) is both x^2 seed 1 and 3x seed 2 — pair is not a receipt
+  - *both (Fraction(9, 1), Fraction(6, 1))*
+
+**Useful for:** calc pedagogy · automatic differentiation reading
+
+### 87 · Origin wrap (mechanism arithmetic) (`ORIGIN_WRAP`)
+*mathoflogic/origin rebuild*
+
+| | |
+|---|---|
+| **V** | distinguishable phases of Closure(n) |
+| **G** | co_propagate (a+b)%n ; iterate |
+| **θ** | returns to itself |
+
+The wrap IS Z/n. Integers are refuse-to-close. co_propagate uses host + and %. Mechanism reads a wrap; it does not birth +.
+
+**Forces**
+- **FORCED** `origin_routes_add81` — wrap + agrees with Peano + on {0..8}^2
+  - *81 pairs {0..8}*
+
+**Breaks on**
+- **FORCED** `origin_numeral_split` — 5 reads differently at n=3,7,12
+  - *{3: 2, 7: 5, 12: 5}*
+- **FORCED** `origin_intruder` — intruder chain is not reached from 0 by S
+  - *Z-chain not reached from N-0*
+
+**Useful for:** arithmetic origin · reification of numerals
+
+### 88 · Detachment as designation-closure (`MODUS_MP`)
+*mathoflogic/modus*
+
+| | |
+|---|---|
+| **V** | nine logic carriers (CL2,K3,LP,L3+,...) |
+| **G** | MP / MT on designated set |
+| **θ** | designated values |
+
+Detachment dies where the glut is designated. K3 gap protects. POST4 can be valid and meaningless. G is not a token in V.
+
+**Forces**
+- **FORCED** `modus_k3_mp` — CL2 and K3 keep MP on the full table
+  - *K3 designated {1}, material-ish Luk imp*
+- **FORCED** `modus_lp_mp_dies` — LP loses MP at (1/2,0)
+  - *witness (a,b)=(1/2,0) imp=1/2*
+
+**Breaks on**
+- **FORCED** `modus_tortoise` — reifying MP as a premise does not detach B (Carroll shape)
+  - *7 tokens, B not among them*
+
+**Useful for:** inference engines · sorites metering
+
+### 89 · Modal frames generated n<=3 (`MODAL_ATLAS`)
+*studio/modal + carriersets/modal, recount*
+
+| | |
+|---|---|
+| **V** | listed W, listed R, atoms p,q |
+| **G** | BOX=all successors DIA=any; filters on R |
+| **θ** | valid on every world of every passing frame under every val |
+
+530 frames = 2+16+512. Reflexive 69, preorder 34, equivalence 8, serial 353, GL-shape 23. 585 was a leftover string. Two S5 lookalikes split on contingency.
+
+**Forces**
+- **FORCED** `modal_frame_counts` — frame counts n=1..3 are 530/69/34/8/353/23
+  - *{'all': 530, 'refl': 69, 'pre': 34, 'eq': 8, 'ser': 353, 'gl': 23}*
+- **FORCED** `modal_gl_lob_t` — Löb forced on 23 GL-shaped frames; T fails at empty R
+  - *n=1 R=[] p=False; BOX holds T fails*
+
+**Breaks on**
+- **FORCED** `modal_s5_split` — two isolated loops do not see contingency; S5 blob does
+  - *loops=False blob=True*
+
+**Useful for:** epistemic maps · deontic D · provability miniature

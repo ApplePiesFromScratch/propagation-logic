@@ -39,8 +39,13 @@ gate(f"all {len(CHECKS)} checks", not bad, str(bad[:2]) if bad else "")
 
 print("\n== 2. data-layer integrity ==")
 ids = [c["id"] for c in ALL]
-gate("85 carriers in 9 sections",
-     len(ALL) == 85 and len(SECTIONS) == 9,
+# Count restated 2026-12-20 (case: b9c0a84 added the Generated Atlas
+# section, +4 carriers; two routes read 89/10 — SECTIONS aggregation and
+# per-module CARRIERS lists; CATALOG render and manifest re-seal agree).
+# The frozen 85/9 billed the pre-atlas cut. Update this constant only
+# with a case like this one recorded.
+gate("89 carriers in 10 sections",
+     len(ALL) == 89 and len(SECTIONS) == 10,
      f"{len(ALL)} carriers, {len(SECTIONS)} sections")
 gate("carrier ids unique", len(set(ids)) == len(ids))
 keys = [c["key"] for c in ALL]
@@ -107,14 +112,14 @@ gate("render_catalog exits 0 and writes CATALOG.md",
      p2.returncode == 0 and cat.exists())
 if cat.exists():
     txt = cat.read_text()
-    gate("catalog carries all 85 carriers",
+    gate("catalog carries all 89 carriers",
          all(f"`{c['key']}`" in txt for c in ALL))
 
 print()
 if failures:
     print(f"GATE: RED — {failures}")
     sys.exit(1)
-print(f"GATE: GREEN — {len(CHECKS)} checks, 85 carriers, "
+print(f"GATE: GREEN — {len(CHECKS)} checks, 89 carriers, "
       f"{paid}/{total} claims paid ({100 * paid / total:.1f}%), "
       "manifest sealed and replayed.")
 

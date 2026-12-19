@@ -680,18 +680,50 @@
   "sha": "843a81831d9c7536"
  },
  {
-  "carriers": 85,
-  "claims": 218,
-  "paid": 113,
-  "paid_fraction": 51.8,
-  "executable_checks_run": 113,
+  "carrier": "PROC_PAIR",
+  "claims": 4,
+  "paid": 4,
+  "failed": 0,
+  "sha_prev": "843a81831d9c7536",
+  "sha": "ac3de3371777a517"
+ },
+ {
+  "carrier": "ORIGIN_WRAP",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "ac3de3371777a517",
+  "sha": "43bf36a567e0edc3"
+ },
+ {
+  "carrier": "MODUS_MP",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "43bf36a567e0edc3",
+  "sha": "4634aed80fffb611"
+ },
+ {
+  "carrier": "MODAL_ATLAS",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "4634aed80fffb611",
+  "sha": "a52a6ea1c2fbf732"
+ },
+ {
+  "carriers": 89,
+  "claims": 231,
+  "paid": 126,
+  "paid_fraction": 54.5,
+  "executable_checks_run": 126,
   "verdict": "PASS/STIPULATED",
   "non_claims": [
    "NOT claimed: that PRESUMED entries are false or even doubtful \u2014 only that this library did not re-derive them, and prices itself accordingly.",
    "NOT claimed: that a carrier's insight prose is itself verified \u2014 the checks decide the Forces/Breaks tables; the prose is commentary.",
    "NOT claimed: completeness \u2014 85 carriers is a library, not the space of all formal systems."
   ],
-  "sha_prev": "843a81831d9c7536",
-  "sha": "ee9f0e358e58d0ef"
+  "sha_prev": "a52a6ea1c2fbf732",
+  "sha": "7ad65439f2226f82"
  }
 ]
